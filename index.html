@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TADC terminal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script/start_up.js" defer></script>
+    <script src="script/icoontjes.js" defer></script>
+    <script src="script/start_menu.js" defer></script>
+    <script src="script/folderomgeving.js" defer></script>
+    <script src="script/popup.js" defer></script>
+    <script src="script/terminal.js" defer></script>
+    <script src="script/glitch_screen.js" defer></script>
+
+    <troginhorse russian="troginhorsicus"></troginhorse>
+</head>
+<body>
+        <!-- Dit is de start-up scherm -->
+         <div id="start_up_container" onclick="startup()"> 
+            <div id="blue_startup"></div>
+            <div id="start_up">
+                <div id="start_upimg">
+                    <img src="images/C&A_logo(trans).png">
+                </div>
+            </div>
+                
+            </div>
+        </div>
+
+        <!-- terminal begin -->
+        <div class="if_statement_check" id="if_statement_check"></div>
+        <div id="terminal_container">
+            <div class="terminal_outside">
+                <button onclick="closing()" id="terminal_close">x</button>
+                <div class="command_line">
+
+                </div>
+                <div class="terminal_creative"> 
+
+                </div>
+                <div class="terminal_inside" id="inside_terminal">
+                    <div class="typing_station" id="typing_station">
+                        
+
+                    </div>
+                    <p  class="master_key">kinger@circus:~$</p><input type="text" class="input_terminal" id="input_station">
+                </div>
+            </div>
+        </div>
+        <!-- terminal end -->
+
+        <!-- Alle belangrijke componenten van de computer interface (folderomgeving, programma's, hoofdscherm, enz.) staan hier -->
+        <div id="main_computerinterface"> 
+
+            
+            <!-- Pop-up inlogbar + blokker achtergrond -->
+             <div id="achtergrondblokker_inlogbar">
+                    <div class="login_omgeving popup" id="log_in">
+                    <div class="folderomgeving_top">
+                        <div class="name_and_icon">
+                            <div class="login_popupname">Welcome to C&A OS</div>
+                        </div>
+                        <div class="folderomgeving_options">
+                            <div class="option_box option_exit" onclick="popupClose('inlog')">
+                                <img src="images/x.png">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="folderomgeving_omgeving" id="popup_omgeving">
+                        <div class="tekstenicoonpopup_container" id="inlogtekst_container">
+                            <div class="popup_icoontje">
+                                <img src="images/password.png" alt="">
+                            </div>
+                            <div class="tekst_popup" id="containerinfo_inlog">
+                                Type a user name and password to log on to C&A OS.
+                                <br>
+                                <br>
+                                <br>
+                                <div class="login_textcontainer"><u>U</u>ser name: <textarea class="input_box" wrap="off"></textarea></div>
+                                <div class="login_textcontainer"><u>P</u>assword: <textarea class="input_box" id="password_input" wrap="off"></textarea></div>
+                            </div>
+                            <div id="buttonoptions_container">
+                                <div class="optie optie_incontainer" onclick="popupClose('inlog')">OK</div>
+                                <div class="optie optie_incontainer" onclick="popupClose('inlog')">Cancel</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+             </div>
+
+             <!-- Blue screen -->
+              <div id="blue_screen">
+                <div id="blue_screen_title">C&A OS</div>
+                <div id="blue_screen_message">
+                    A fatal exception 0E has occurated at 0057:0000003F. The current application will be terminated.
+                    <br>
+                    <br>
+                    * Press any key to terminate the current application.
+                    <br>
+                    * Press CTRL+ALT+DEL again to restart your computer. You will lose any unsaved information in all applications.
+                </div>
+                <div id="blue_screen_bottom_message">Press any key to continue _</div>
+              </div>
+            
+             <!-- Glitchscherm (CLI is geopend) -->
+             <div id="glitch_screen">
+                <div id="icons">
+                    <div id='caine_1' class="glitch_icon">
+                        <img src="images/caine_laughing.gif" alt="">
+                    </div>
+
+                    <div id='caine_2' class="glitch_icon">
+                        <img src="images/caine_laughing.gif" alt="">
+                    </div>
+
+                    <div id='caine_3' class="glitch_icon">
+                        <img src="images/caine_laughing.gif" alt="">
+                    </div>
+
+                    <div id='caine_4' class="glitch_icon">
+                        <img src="images/caine_laughing.gif" alt="">
+                    </div>
+
+                    <div id='caine_5' class="glitch_icon">
+                        <img src="images/caine_laughing.gif" alt="">
+                    </div>
+
+                    <div id="bubble_1" class="glitch_icon">
+                        <img src="images/bubble_laughing.gif" alt="">
+                    </div>
+
+                    <div id="bubble_2" class="glitch_icon">
+                        <img src="images/bubble_laughing.gif" alt="">
+                    </div>
+
+                    <div id="bubble_3" class="glitch_icon">
+                        <img src="images/bubble_laughing.gif" alt="">
+                    </div>
+
+                    <div id="bubble_4" class="glitch_icon">
+                        <img src="images/bubble_laughing.gif" alt="">
+                    </div>
+
+                </div>
+
+                <div id="glitch_screen1">
+                    <img src="images/glitch_screen/glitch_screen1.png" alt="">
+                </div>
+
+                
+                <div id="glitch_screen2">
+                    <div class="gr" id="white-1"></div>
+                    <div class="gr" id="white-2-container">
+                        <div id="white-2-1"></div>
+                        <div id="white-2-2"></div>
+                        <div id="white-2-3"></div>
+                        <div id="white-2-4"></div>
+                    </div>
+                    <div class="gr" id="white-3-container">
+                        <div id="white-3-1"></div>
+                        <div id="white-3-2"></div>
+                        <div id="white-3-3"></div>
+                        <div id="white-3-4"></div>
+                    </div>
+                    <div id="white-4"></div>
+                    <div id="white-5"></div>
+                    <div id="white-6"></div>
+                    <div id="white-7-container" class="gr">
+                        <div id="white-7-1"></div>
+                        <div id="white-7-2"></div>
+                        <div id="white-7-3"></div>
+                    </div>
+                    <div id="white-8-container" class="gr">
+                        <div id="white-8-1"></div>
+                        <div id="white-8-2"></div>
+                        <div id="red-number2"></div>
+                        <div id="red-number1"></div>
+                        <div id="white-8-3"></div>
+                    </div>
+                    <div id="white-9-container" class="gr">
+                        <div id="white-9-1"></div>
+                        <div id="white-9-2"></div>
+                        <div id="white-9-3"></div>
+                        <div id="red-number4"></div>
+                        <div id="red-number3"></div>
+                        <div id="white-9-4"></div>
+                    </div>
+                    <div id="white-10-container" class="gr">
+                        <div id="white-10-1"></div>
+                        <div id="white-10-2"></div>
+                        <div id="white-10-3"></div>
+                        <div id="white-10-4"></div>
+                    </div>
+
+                    <div id="white-11-container" class="gr">
+                        <div id="white-11-1"></div>
+                        <div id="white-11-2"></div>
+                    </div>
+
+                    <div id="white-12-container" class="gr">
+                        <div id="white-12-1"></div>
+                    </div>
+
+                    <div id="trans-2-container" class="gr">
+                        <div id="trans-2-1"></div>
+                        <div id="trans-2-2"></div>
+                    </div>
+                    <div id="rednumber-5"></div>
+                    <div id="rednumber-6"></div>
+                    <div id="purple-1-container" class="gr">
+                        <div id="purple-1-1"></div>
+                        <div id="purple-1-2"></div>
+                        <div id="purple-1-3"></div>
+                        <div id="purple-1-4"></div>
+                        <div id="purple-1-5"></div>
+                    </div>
+                    <div id="purple-2"></div>
+                    <div id="purple-3-container" class="gr">
+                        <div id="purple-3-1"></div>
+                        <div id="purple-3-2"></div>
+                    </div>
+                    <div id="purple-4-container" class="gr">
+                        <div id="purple-4-1"></div>
+                        <div id="purple-4-2"></div>
+                        <div id="purple-4-3"></div>
+                    </div>
+                    <div id="purple-5-container" class="gr">
+                        <div id="purple-5-1"></div>
+                        <div id="purple-5-2"></div>
+                        <div id="purple-5-3"></div>
+                    </div>
+                    <div id="purple-6-container" class="gr">
+                        <div id="purple-6-1"></div>
+                        <div id="purple-6-2"></div>
+                        <div id="purple-6-3"></div>
+                    </div>
+                    <div id="purple-7-container" class="gr">
+                        <div id="purple-7-1"></div>
+                        <div id="purple-7-2"></div>
+                        <div id="purple-7-3"></div>
+                    </div>
+                    <div id="purple-8-container" class="gr">
+                        <div id="purple-8-1"></div>
+                        <div id="purple-8-2"></div>
+                        <div id="purple-8-3"></div>
+                    </div>
+                    <div id="trans-3-container" class="gr">
+                        <div id="trans-3-1"></div>
+                        <div id="trans-3-2"></div>
+                        <div id="trans-3-3"></div>
+                        <div id="trans-3-4"></div>
+                    </div>
+                    <div id="trans-4-container" class="gr">
+                        <div id="trans-4-1"></div>
+                        <div id="trans-4-2"></div>
+                        <div id="trans-4-3"></div>
+                    </div>
+                    <div id="trans-5-container" class="gr">
+                        <div id="trans-5-1"></div>
+                        <div id="trans-5-2"></div>
+                    </div>
+                    <div id="trans-6-container" class="gr">
+                        <div id="trans-6-1"></div>
+                        <div id="trans-6-2"></div>
+                    </div>
+                    <div id="gray-1-container" class="gr">
+                        <div id="gray-1-1"></div>
+                        <div id="gray-1-2"></div>
+                        <div id="gray-1-3"></div>
+                        <div id="gray-1-4"></div>
+                        <div id="gray-1-5"></div>
+                    </div>
+                    <div id="gray-2-container" class="gr">
+                        <div id="gray-2-1"></div>
+                        <div id="gray-2-2"></div>
+                        <div id="gray-2-3"></div>
+                        <div id="gray-2-4"></div>
+                        <div id="gray-2-5"></div>
+                        <div id="gray-2-6"></div>
+                        <div id="gray-2-7"></div>
+                        <div id="gray-2-8"></div>
+                        <div id="gray-2-9"></div>
+                        <div id="gray-2-10"></div>
+                        <div id="gray-2-11"></div>
+                    </div>
+                    <div id="gray-3-container" class="gr">
+                        <div id="gray-3-1"></div>
+                        <div id="gray-3-2"></div>
+                        <div id="gray-3-3"></div>
+                        <div id="gray-3-4"></div>
+                        <div id="gray-3-5"></div>
+                        <div id="gray-3-6"></div>
+                        <div id="gray-3-7"></div>
+                        <div id="gray-3-8"></div>
+                        <div id="gray-3-9"></div>
+                        <div id="gray-3-10"></div>
+                        <div id="gray-3-11"></div>
+                    </div>
+
+
+
+                </div>
+
+            <!-- !!! Bijna alles in hier en glitch_screen2 veranderen naar classes -->
+                <div id="glitch_screen3"> 
+                    <div id="gray-container-g3">
+
+                        <div id="white_boxes">
+                            <div class="gr white-1"></div> <!-- !!! -->
+                            <div class="gr white-2-container"> <!-- !!! -->
+                                <div class="white-2-1"></div> <!-- !!! -->
+                                <div class="white-2-2"></div> <!-- !!! -->
+                                <div class="white-2-3"></div> <!-- !!! -->
+                                <div class="white-2-4"></div> <!-- !!! -->
+                            </div>
+                            <div class="gr white-3-container">
+                                <div class="white-3-1"></div>
+                                <div id="white-3-2-2"></div> 
+                                <div class="white-3-3"></div> <!-- !!! -->
+                                <div class="white-3-4"></div> <!-- !!! -->
+                            </div>
+
+                            <div class="white-4"></div> <!-- !!! -->
+                            <div class="white-5"></div> <!-- !!! -->
+                            <div class="white-6"></div> <!-- !!! -->
+                            <div class="white-7-container gr"> <!-- !!! -->
+                                <div class="white-7-1"></div> <!-- !!! -->
+                                <div class="white-7-2"></div> <!-- !!! -->
+                                <div class="white-7-3"></div> <!-- !!! -->
+                            </div>
+                            <div class="white-8-container gr"> <!-- !!! -->
+                                <div id="white-8-1-1"></div>
+                                <div id="white-8-between"></div>
+                                <div id="white-8-2-2"></div>
+                                <div class="white-8-3"></div> <!-- !!! ? -->
+                                <div id="white-8-4"></div> <!-- zelf toegevoegd -->
+                            </div>
+                            <div id="white-9-g3"></div> <!-- zelf toegevoegd -->
+                        </div>
+
+                        <div id="sides-container-2">
+                            <div id="sides-1-1"></div>
+                            <div id="sides-2-1"></div>
+                            <div id="sides-3-1"></div>
+                            <div id="sides-4-1"></div>
+                            <div id="sides-5-1"></div>
+                            <div id="sides-6-1"></div>
+                            <div id="sides-7-1"></div>
+                            <div id="sides-8-1"></div>
+                            <div id="sides-9-1"></div>
+                        </div>
+
+                        <div id="glitch_e">
+                            <div class="ge">
+                                <div class="blue"></div>
+                            </div>
+                            <div class="ge">
+                                <div class="blue"></div>
+                                <div id="g_blue"></div>
+                                <div class="end_ge" id="end_ge1">
+                                    <div id="inside_endge-1"></div>
+                                    <div id="inside_endge-2"></div>
+                                </div>
+                            </div>
+                            <div class="ge">
+                                <div class="blue"></div>
+                                <div id="colorline1"></div>
+                                <div id="colorline2"></div>
+                            </div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-1"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-2"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-3"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-4"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-5"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-6"></div>
+                        </div>
+
+                        <div class="sides gr">
+                            <div id="sides-7"></div>
+                        </div>
+
+                    </div>
+                    
+
+                    <div class="gr gray-1-container"> <!-- !!! -->
+                        <div class="gray-1-1"></div> <!-- !!! -->
+                        <div class="gray-1-2"></div> <!-- !!! -->
+                        <div class="gray-1-3"></div> <!-- !!! -->
+                        <div class="gray-1-4"></div> <!-- !!! -->
+                        <div class="gray-1-5"></div> <!-- !!! -->
+                    </div>
+                    <div class="gr gray-2-container"> <!-- !!! -->
+                        <div class="gray-2-1"></div> <!-- !!! -->
+                        <div class="gray-2-2"></div> <!-- !!! -->
+                        <div class="gray-2-3"></div> <!-- !!! -->
+                        <div class="gray-2-4"></div> <!-- !!! -->
+                        <div class="gray-2-5"></div> <!-- !!! -->
+                        <div class="gray-2-6"></div> <!-- !!! -->
+                        <div class="gray-2-7"></div> <!-- !!! -->
+                        <div class="gray-2-8"></div> <!-- !!! -->
+                        <div class="gray-2-9"></div> <!-- !!! -->
+                        <div class="gray-2-10"></div> <!-- !!! -->
+                        <div class="gray-2-11"></div> <!-- !!! -->
+                        <div id="gray-2-12"></div> <!-- zelf toegevoegd -->
+                        <div id="gray-2-13"></div> <!-- zelf toegevoegd -->
+                    </div>
+                    <div class="gr gray-3-container"> <!-- !!! -->
+                        <div class="gray-3-1"></div> <!-- !!! -->
+                        <div class="gray-3-2"></div> <!-- !!! -->
+                        <div class="gray-3-3"></div> <!-- !!! --> 
+                        <div class="gray-3-4"></div> <!-- !!! -->
+                        <div class="gray-3-5"></div> <!-- !!! -->
+                        <div class="gray-3-6"></div> <!-- !!! -->
+                        <div class="gray-3-7"></div> <!-- !!! -->
+                        <div class="gray-3-8"></div> <!-- !!! -->
+                        <div class="gray-3-9"></div> <!-- !!! -->
+                        <div class="gray-3-10"></div> <!-- !!! -->
+                        <div class="gray-3-11"></div> <!-- !!! -->
+                    </div>
+
+                </div>
+
+                </div>
+             </div>
+            
+            <!-- Pop-up bar -->
+            <div class="popup" id="popupbar_omgeving">
+                <div class="folderomgeving_top">
+                    <div class="name_and_icon">
+                        <div class="popup_name">Unable to load application/folder</div>
+                    </div>
+                    <div class="folderomgeving_options">
+                        <div class="option_box option_exit" onclick="popupClose('cantopen')">
+                            <img src="images/x.png" alt="">
+                        </div>
+                        <div class=""></div>
+                    </div>
+                </div>
+                <div class="folderomgeving_omgeving" id="popup_omgeving">
+                    <div class="tekstenicoonpopup_container"> <!-- !!!  -->
+                        <div class="popup_icoontje"> <!-- !!! -->
+                            <img src="images/placeholder.png" alt="">
+                        </div>
+                        <div class="tekst_popup">Can't load application/folder (error code=31)</div> <!-- !!! -->
+                    </div>
+
+                    <div class="optie" onclick="popupClose('cantopen')">OK</div>
+                </div>
+             </div>
+             
+            <!-- Folderomgeving / OS explorer template -->
+            <div id="folderomgeving_container">
+                <div class="folder_omgeving">
+                        <div class="folderomgeving_top">
+                            <div class="name_and_icon">
+                                <div class="icon_folderomgeving">
+                                    <img src="images/folder_open.png">
+                                </div>
+                                <div class="folder_location">
+                                    Exploring - C:\
+                                </div>
+                            </div>
+
+                            <div class="folderomgeving_options">
+                                <div class="option_box option_hide">
+                                    <img src="images/placeholder.png">
+                                </div>
+                                <div class="option_box option_minimalize">
+                                    <img src="images/placeholder.png">
+                                </div>
+                                <div class="option_box option_exit" onclick="closeFolderOmgeving()">
+                                    <img src="images/x.png">
+                                </div>
+                            </div>
+                            
+                        </div>
+
+                        <div class="folderomgeving_center">
+                            <div class="folderomgevingcenteroptions_container">
+                                <div class="folderomgevingcenter_option file">
+                                    <span><u>F</u>ile</span>
+                                </div>
+                                <div class="folderomgevingcenter_option edit">
+                                    <span><u>E</u>dit</span>
+                                </div>
+                                <div class="folderomgevingcenter_option folder">
+                                    <span><u>V</u>iew</span>
+                                </div>
+                                <div class="folderomgevingcenter_option folder">
+                                    <span><u>H</u>elp</span>
+                                </div>
+                            </div>
+                            <div class="folderomgevingcenter_otheroptionscontainer">
+                                <div class="welkeomgeving_tab">
+                                    <div class="welkeomgeving_icoontje">
+                                        <img src="images/Windows_95_FOLDER.png"></img>
+                                    </div>
+
+                                    <div class="welkeomgeving_text">
+                                        placeholder
+                                    </div>
+
+                                    <div class="arrow_welkeomgevintab">
+                                        <img src="https://images.icon-icons.com/1339/PNG/512/arrowpointingdown_87499.png">
+                                    </div>
+                                </div>
+                                <div class="otheroptions_buttons">
+                                    <div class="rowoptions rowoptions_1">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon1.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="rowoptions rowoptions_2">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon2.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon3.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="rowoptions rowoptions_3">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon4.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon5.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon6.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="rowoptions rowoptions_4">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon7.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="rowoptions rowoptions_5">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon8.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon9.png">
+                                        </div>
+                                    </div>
+
+                                    <div class="rowoptions rowoptions_6">
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon11.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon12.png">
+                                        </div>
+                                        <div class="otheroption_button">
+                                            <img src="images/Icon13.png">
+                                        </div>
+
+                                        
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="folderomgeving_omgeving">
+                                <div class="folderprogram_container">
+                                    <div class="folder-program"> <!-- Template -->
+                                        <div class="folderprogram_icon">
+                                            <img src="images/placeholder.png">
+                                        </div>
+                                        <div class="folderprogram_text">
+                                            text
+                                        </div>
+                                    </div>
+                                    <div class="folder-program"> <!-- Template -->
+                                        <div class="folderprogram_icon">
+                                            <img src="images/placeholder.png">
+                                        </div>
+                                        <div class="folderprogram_text">
+                                            text
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+
+                        <div class="folderomgeving_bottom">
+                            <div class="howmany_selected">
+                                <div class="objects">-- object(s)</div>
+                            </div>
+                            <div class="other_status"></div>
+                        </div>
+                </div>
+                
+            </div>
+
+            <!-- apps hoofdscherm -->
+                <div class="icoontjes_container">
+                    <div class="icoontje_template, template"> <!-- template element, 'doos' waarin app/folder zich vormgeeft -->
+                        <div class="icoontje"> <!-- doos waarin afbeelding template komt -->
+                            <img src=""></img> <!-- afbeelding voor de doos -->
+                        </div>
+                        <div class="icoontje_text">My Computer (test)</div> <!-- tekst van de app/folder -->
+                    </div>
+                </div> 
+            <!-- taskbar -->
+            <header class="header"> <!-- Taskbar met start-tab en andere tabs -->
+
+                        <div id="start_menu"> <!-- Startmenu -->
+                            <div id="nameos_container">
+                                <div id="name_os">Caine & Abel</div>
+                            </div>
+                            <div id="startmenuappsfolders_container">
+                                <div class="option_startmenu, template"> <!-- Template startmenu optie -->
+                                    <div class="icoontje startmenu_icoontje"><img src="images/folder_template.png"></div>
+                                    <div class="startmenuoption_text">Programs</div>
+                                    <div class="arrow_startmenu"></div>
+                                    
+                                    <div class="optionsextratab_container"> <!-- !!! -->
+                                        <div class="options_extratab, template">
+                                            <div class="optionsextratab_icoontje"></div>
+                                            <div class="optionsextratab_naam">
+                                                Naam
+                                            </div>
+                                            <div class="arrow_extratab"></div>
+                                        </div>
+                                        
+                                    </div>
+                                </div>
+                                
+                            </div>
+                        </div>
+                        
+
+    <!-- Folderomgeving / OS explorer template -->
+
+        <div id="folderomgeving_container">
+            <div class="folder_omgeving">
+                    <div class="folderomgeving_top">
+                        <div class="name_and_icon">
+                            <div class="icon_folderomgeving">
+                                <img src="images/placeholder.png">
+                            </div>
+                            <div class="folder_location">
+                                Exploring - C:\
+                            </div>
+                        </div>
+
+                        <div class="folderomgeving_options">
+                            <div class="option_box option_hide">
+                                <img src="images/placeholder.png">
+                            </div>
+                            <div class="option_box option_minimalize">
+                                <img src="images/placeholder.png">
+                            </div>
+                            <div class="option_box option_exit">
+                                <img src="images/x.png">
+                            </div>
+                        </div>
+                        
+                    </div>
+
+                    <div class="folderomgeving_center">
+                        <div class="folderomgevingcenteroptions_container">
+                            <div class="folderomgevingcenter_option file">
+                                <span><u>F</u>ile</span>
+                            </div>
+                            <div class="folderomgevingcenter_option edit">
+                                <span><u>E</u>dit</span>
+                            </div>
+                            <div class="folderomgevingcenter_option folder">
+                                <span><u>V</u>iew</span>
+                            </div>
+                            <div class="folderomgevingcenter_option folder">
+                                <span><u>H</u>elp</span>
+                            </div>
+                        </div>
+                        <div class="folderomgevingcenter_otheroptionscontainer">
+                            <div class="welkeomgeving_tab">
+                                <div class="welkeomgeving_icoontje">
+                                </div>
+
+                                <div class="welkeomgeving_text">
+                                    placeholder
+                                </div>
+
+                                <div class="arrow_welkeomgevintab">
+                                    <img src="https://images.icon-icons.com/1339/PNG/512/arrowpointingdown_87499.png">
+                                </div>
+                            </div>
+                            <div class="otheroptions_buttons">
+                                <div class="rowoptions rowoptions_1">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                </div>
+
+                                <div class="rowoptions rowoptions_2">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                </div>
+
+                                <div class="rowoptions rowoptions_3">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                </div>
+
+                                <div class="rowoptions rowoptions_4">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                </div>
+
+                                <div class="rowoptions rowoptions_5">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                </div>
+
+                                <div class="rowoptions rowoptions_6">
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="otheroption_button">
+                                        <img src="images/placeholder.png">
+                                    </div>
+
+                                    
+                                </div>
+                            </div>
+                        </div>
+                        <div class="folderomgeving_omgeving">
+                            <div class="folderprogram_container">
+                                <div class="folder-program"> <!-- Template -->
+                                    <div class="folderprogram_icon">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="folderprogram_text">
+                                        text
+                                    </div>
+                                </div>
+                                <div class="folder-program"> <!-- Template -->
+                                    <div class="folderprogram_icon">
+                                        <img src="images/placeholder.png">
+                                    </div>
+                                    <div class="folderprogram_text">
+                                        text
+                                    </div>
+                                </div>
+                            </div>
+                            
+                        </div>
+                    </div>
+
+                    <div class="folderomgeving_bottom">
+                        <div class="howmany_selected">
+                            <div class="objects">-- object(s)</div>
+                        </div>
+                        <div class="other_status"></div>
+                    </div>
+            </div>
+            
+        </div>
+
+                        <ul class="nav__list">
+                            <li class="start" onclick="openStartMenu('open')">
+                                <img src="images/C&A-Pixel.png"><b>Start</b>
+                            </li>
+                            <li class="programapp">
+                                <img src="images/placeholder.png"><div class="programmaapp_text">programma/app</div>
+                            </li>
+                        </ul>
+                <div id="time">
+                    <div id="icon_time">
+                        <img src="images/wave.png">
+                    </div>
+                    <div id="time_text">8:25 PM</div>
+                </div>
+            </header>
+        </div>
+</body>
+</html>

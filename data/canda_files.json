@@ -1,0 +1,135 @@
+{
+    "files": [
+            {
+                    "name": "Command",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Config",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Cookies",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Cursors",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Favorites",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+
+            {
+                "name": "Characters",
+                "filename": "images/Windows_95_FOLDER.png"
+            },
+            
+
+            {
+                    "name": "Forms",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Help",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "History",
+                    "filename": "images/shell.png"
+            },
+            {
+                    "name": "Java",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Media",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Msapps",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Msremote.sfs",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Occache",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Options",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "SendTo",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Start Menu",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "System",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Temp",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Temporary Internet Files",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Wordview",
+                    "filename": "images/Windows_95_FOLDER.png"
+            },
+            {
+                    "name": "Accessor.grp",
+                    "filename": "images/file.png"
+            },
+            {
+                    "name": "Accstat.exe",
+                    "filename": "images/file.png"
+            },
+            {
+                    "name": "Accessor.grp",
+                    "filename": "images/registry.png"
+            },
+            {
+                    "name": "Accstat.exe",
+                    "filename": "images/file.png"
+            },
+            {
+                    "name": "Addlfnpr.reg",
+                    "filename": "images/registry.png"
+            },
+            {
+                    "name": "Ahharis.pwl",
+                    "filename": "images/file.png"
+            },
+            {
+                    "name": "aharris.xlb",
+                    "filename": "images/excel.png"
+            },
+            {
+                    "name": "Arp.exe",
+                    "filename": "images/application.png"
+            },
+            {
+                    "name": "Black Thatch.bmp",
+                    "filename": "images/bitmap.png"
+            },
+            {
+                    "name": "Blue Rivets.bmp",
+                    "filename": "images/bitmap.png"
+            },
+            {
+                    "name": "Bubbles.bmp",
+                    "filename": "images/bitmap.png"
+            }
+    ]
+}

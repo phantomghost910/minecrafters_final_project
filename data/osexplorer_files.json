@@ -1,0 +1,168 @@
+{
+        "files": [
+                {
+                        "name": "Acrobat3",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Aol30",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Corel",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Doscd",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "downloads",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "extracanda",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "junk",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "LI5",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Multimedia Files",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "My Documents",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "MyFiles",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "naomi",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "NatSpeak",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "net",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Program Files",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Recycled",
+                        "filename": "images/trashbin.png"
+                },
+                {
+                        "name": "Temp",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "CANDA",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "Zoom",
+                        "filename": "images/Windows_95_FOLDER.png"
+                },
+                {
+                        "name": "autoexec.bat",
+                        "filename": "images/batch.png"
+                },
+                {
+                        "name": "Bootlog.prv",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "Bootlog.txt",
+                        "filename": "images/text.png"
+                },
+                {
+                        "name": "Command.com",
+                        "filename": "images/application.png"
+                },
+                {
+                        "name": "Config.sys",
+                        "filename": "images/system_file.png"
+                },
+                {
+                        "name": "Detlog.old",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "Detlog.txt",
+                        "filename": "images/text.png"
+                },
+                {
+                        "name": "Drvspace.bin",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "ExtraCANDA<br>OSNT.exe",
+                        "filename": "images/application.png"
+                },
+                {
+                        "name": "Faclog.txt",
+                        "filename": "images/text.png"
+                },
+                {
+                        "name": "ffastun.ffa",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "ffastun.ffl",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "ffastun.ffo",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "ffastun0.ffx",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "Frunlog.txt",
+                        "filename": "images/text.png"
+                },
+                {
+                        "name": "lo.sys",
+                        "filename": "images/system_file.png"
+                },
+                {
+                        "name": "Logo.pls",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "logo.sys",
+                        "filename": "images/system_file.png"
+                },
+                {
+                        "name": "Msdos.sys",
+                        "filename": "images/system_file.png"
+                },
+                {
+                        "name": "Resetlog.txt",
+                        "filename": "images/text.png"
+                },
+                {
+                        "name": "Scandisk.log",
+                        "filename": "images/file.png"
+                },
+                {
+                        "name": "Strtlogo.oem",
+                        "filename": "images/file.png"
+                }
+        ]
+}
